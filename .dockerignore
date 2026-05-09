@@ -1,0 +1,14 @@
+.git
+.idea
+.vscode
+node_modules
+dist
+build
+target
+frontend/node_modules
+frontend/dist
+backend/target
+backend/.mvn
+backend/.idea
+backend/.vscode
+*.log

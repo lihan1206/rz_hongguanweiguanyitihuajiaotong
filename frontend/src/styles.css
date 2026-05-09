@@ -1,0 +1,111 @@
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  font-family: Inter, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(22, 119, 255, 0.28), transparent 30%),
+    radial-gradient(circle at top right, rgba(255, 122, 69, 0.22), transparent 26%),
+    linear-gradient(180deg, #0f172a 0%, #0b1220 100%);
+}
+
+.app-layout {
+  min-height: 100vh;
+  background: transparent;
+}
+
+.app-footer {
+  padding: 20px 0 36px;
+  text-align: center;
+}
+
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.15fr minmax(320px, 420px);
+  gap: 24px;
+  align-items: center;
+  padding: 32px;
+}
+
+.login-hero {
+  padding: 24px;
+}
+
+.login-card {
+  width: 100%;
+  border-radius: 22px !important;
+  background: rgba(255, 255, 255, 0.96) !important;
+  box-shadow: 0 18px 48px rgba(15, 23, 42, 0.26);
+}
+
+.workspace-layout {
+  min-height: calc(100vh - 64px);
+  background: transparent;
+}
+
+.workspace-sider {
+  padding-top: 20px;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.96), rgba(2, 6, 23, 0.98)) !important;
+}
+
+.sider-brand {
+  padding: 0 20px 20px;
+}
+
+.sider-actions {
+  padding: 20px;
+}
+
+.workspace-main {
+  background: transparent;
+}
+
+.workspace-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  height: auto !important;
+  line-height: normal;
+  margin: 16px;
+  padding: 20px 24px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.82) !important;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.16);
+}
+
+.workspace-content {
+  padding: 0 16px 16px;
+}
+
+.workspace-loading {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+.glass-card {
+  border-radius: 20px !important;
+  background: rgba(255, 255, 255, 0.9) !important;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.7) !important;
+}
+
+@media (max-width: 768px) {
+  .login-page {
+    grid-template-columns: 1fr;
+    padding: 20px 16px;
+  }
+
+  .login-hero {
+    padding: 0;
+  }
+
+  .workspace-header {
+    margin: 12px 12px 16px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
